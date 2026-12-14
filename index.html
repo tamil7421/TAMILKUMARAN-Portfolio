@@ -11,7 +11,19 @@
   <header class="site-header">
     <div class="container header-container">
       <a href="#home" class="brand-name">TAMILKUMARAN R</a>
-      <nav class="main-nav" aria-label="Primary Navigation">
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary Navigation">
         <ul class="nav-list">
           <li><a href="#home" class="nav-link">Home</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
@@ -118,59 +130,12 @@
     <section id="projects" class="projects-section">
       <div class="container">
         <h2 class="section-heading">Projects</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <h3 class="project-title">
-              AI-Powered Fisheries Resource Prediction and Maritime Safety Monitoring System
-            </h3>
-            <p class="project-description">
-              An intelligent platform focused on vessel tracking, fisheries resource monitoring and maritime safety.
-            </p>
-            <ul class="project-tech-list" aria-label="Technologies used">
-              <li class="tech-tag">React</li>
-              <li class="tech-tag">Python</li>
-              <li class="tech-tag">FastAPI</li>
-            </ul>
-            <div class="project-links">
-              <a href="#" class="project-link">GitHub Repository (Placeholder)</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3 class="project-title">
-              EIDEAFORGE - Student Idea Pitching Platform
-            </h3>
-            <p class="project-description">
-              A platform supporting student idea submissions, team formation and competition evaluation.
-            </p>
-            <ul class="project-tech-list" aria-label="Technologies used">
-              <li class="tech-tag">React</li>
-              <li class="tech-tag">Node.js</li>
-              <li class="tech-tag">MongoDB</li>
-            </ul>
-            <div class="project-links">
-              <a href="#" class="project-link">GitHub Repository (Placeholder)</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3 class="project-title">
-              Web-Based Agricultural Intelligence System
-            </h3>
-            <p class="project-description">
-              A web-based platform for crop planning, farm activity management and agricultural operations.
-            </p>
-            <ul class="project-tech-list" aria-label="Technologies used">
-              <li class="tech-tag">React</li>
-              <li class="tech-tag">Node.js</li>
-              <li class="tech-tag">Express</li>
-              <li class="tech-tag">MongoDB</li>
-            </ul>
-            <div class="project-links">
-              <a href="#" class="project-link">GitHub Repository (Placeholder)</a>
-            </div>
-          </article>
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-category="HTML/CSS" aria-pressed="false">HTML/CSS</button>
+          <button type="button" class="filter-btn" data-category="JavaScript" aria-pressed="false">JavaScript</button>
         </div>
+        <div class="projects-grid" id="projects-grid"></div>
       </div>
     </section>
 
@@ -244,5 +209,6 @@
       </ul>
     </div>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
