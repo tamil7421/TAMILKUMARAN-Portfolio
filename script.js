@@ -8,10 +8,10 @@ const projects = [
     category: "Full Stack"
   },
   {
-    title: "EIDEAFORGE - Student Idea Pitching Platform",
+    title: "AGRO HUB - DIGITAL MARKETPLACE FOR FARMERS",
     description:
-      "A platform supporting student idea submissions, team formation and competition evaluation.",
-    tags: ["React", "Node.js", "MongoDB"],
+      "A digital marketplace connecting farmers with buyers, enabling agricultural product listings, direct transactions and better market access.",
+    tags: ["React", "Node.js", "Express.js", "MongoDB"],
     link: "",
     category: "JavaScript"
   },
